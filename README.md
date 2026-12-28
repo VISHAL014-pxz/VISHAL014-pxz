@@ -17,6 +17,8 @@
   <img src="https://streak-stats.demolab.com/?user=vishal014-pxz&theme=nightowl&hide_border=true&cache_seconds=86400" width="49%" alt="GitHub Streak" />
 </p>
 
+[Stats workflow guide](./docs/stats-workflow.md)
+
 ## 💻 Most Used Languages
 
 <p align="center">
