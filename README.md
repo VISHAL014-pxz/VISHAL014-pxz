@@ -13,14 +13,14 @@
 ## 📊 GitHub Stats & Streak
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishal014-pxz&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Stats" />
+  <img src="./profile/stats.svg" width="49%" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com/?user=vishal014-pxz&theme=nightowl&hide_border=true&cache_seconds=86400" width="49%" alt="GitHub Streak" />
 </p>
 
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishal014-pxz&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
+  <img src="./profile/top-langs.svg" width="48%" alt="Top Languages" />
 </p>
 
 ## 📈 Contribution Activity
@@ -81,7 +81,7 @@
 
 <p align="center">
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" />
-  <img src="https://www.vectorlogo.zone/logos/visualstudiocode/visualstudiocode-icon.svg" alt="VS Code" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" />
 </p>
 
 ## 🔗 Connect with Me
