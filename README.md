@@ -3,7 +3,9 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 👋 I'm Vishal, an AI & Data Science student.
+- 🤖 Interested in AI and automation.
+- 💻 I build web apps and AI projects.
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
