@@ -29,6 +29,14 @@
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vishal014-pxz&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph" />
 </p>
 
+## 🚀 Featured Projects
+
+| Project | Description |
+| --- | --- |
+| [Trip Planner AI](https://github.com/VISHAL014-pxz/trip-planner-ai) | AI travel planning application |
+| [Cafe](https://github.com/VISHAL014-pxz/Cafe) | Cafe billing and table booking application |
+| [Vehicle Rental](https://github.com/VISHAL014-pxz/Vehicle-Rental) | Vehicle rental application |
+
 ## 🛠️ Languages & Tools
 
 ### Programming Languages
